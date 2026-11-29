@@ -6732,5 +6732,21 @@
     "description": "CIA agents Chris and Lee face a trust-testing mission from Santiago to Easter Island during 1973 in Chile.",
     "language": "Spanish",
     "mediaid": "tt15799564"
+  },
+  "tt6718170": {
+    "title": "The Super Mario Bros. Movie",
+    "year": "2023",
+    "studio": "Illumination, Nintendo",
+    "description": "Brooklyn plumbers Mario and Luigi are warped to the magical Mushroom Kingdom, and Mario must team up with Princess Peach, Toad, and Donkey Kong to save Luigi from the evil Bowser.",
+    "language": "eng",
+    "mediaid": "tt6718170"
+  },
+  "tt28650488": {
+    "title": "The Super Mario Galaxy Movie",
+    "year": "2026",
+    "studio": "",
+    "description": "Mario ventures into space, exploring cosmic worlds and tackling galactic challenges far from the familiar Mushroom Kingdom.",
+    "language": "eng",
+    "mediaid": "tt28650488"
   }
 }
