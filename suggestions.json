@@ -26,5 +26,12 @@
     "id": "0838ff97-f63d-423a-8902-b67903f9d775",
     "type": "app",
     "checked": false
+  },
+  {
+    "suggestionId": "cb7f04c0-5948-413d-8a24-b6e97a6d8a91",
+    "text": "F1 viser i alt tab",
+    "id": "e7c2f8eb-1dbe-40a8-a1cc-ef68453f4024",
+    "type": "app",
+    "checked": false
   }
 ]
