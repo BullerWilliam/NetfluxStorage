@@ -33,5 +33,12 @@
     "id": "0838ff97-f63d-423a-8902-b67903f9d775",
     "type": "app",
     "checked": false
+  },
+  {
+    "suggestionId": "cfe2870f-15b5-4fa0-994b-fa98b6b910c6",
+    "text": "press C for captions",
+    "id": "a4643ac8-e613-4e0d-bb65-5fa66c44fa61",
+    "type": "app",
+    "checked": false
   }
 ]
