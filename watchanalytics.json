@@ -42,21 +42,21 @@
       }
     },
     "2026-11-30": {
-      "total": 2,
+      "total": 3,
       "titles": {
-        "minecraftmovie": 2
+        "minecraftmovie": 3
       },
       "hours": {
         "15": {
-          "minecraftmovie": 2
+          "minecraftmovie": 3
         }
       },
       "users": {
-        "ea2de946-5372-45ee-89a6-3c67e658bf11": 2
+        "ea2de946-5372-45ee-89a6-3c67e658bf11": 3
       },
       "titleUsers": {
         "minecraftmovie": {
-          "ea2de946-5372-45ee-89a6-3c67e658bf11": 2
+          "ea2de946-5372-45ee-89a6-3c67e658bf11": 3
         }
       }
     }
