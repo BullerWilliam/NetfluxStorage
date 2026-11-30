@@ -12,5 +12,12 @@
     "id": "2bf2a744-ff62-4992-a8eb-9632fc01018e",
     "type": "app",
     "checked": false
+  },
+  {
+    "suggestionId": "bdde3c3a-6fd5-4045-ab08-52adb3f48cfd",
+    "text": "make .bat version of all bullerwilliams apps",
+    "id": "0838ff97-f63d-423a-8902-b67903f9d775",
+    "type": "app",
+    "checked": false
   }
 ]
