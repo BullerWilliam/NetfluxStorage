@@ -26,5 +26,12 @@
     "id": "0838ff97-f63d-423a-8902-b67903f9d775",
     "type": "app",
     "checked": false
+  },
+  {
+    "suggestionId": "a8340454-45f3-4090-9771-aaf81f0f5059",
+    "text": "change username selection popup to not be a window an themed",
+    "id": "e34d7d92-ac85-47ff-ad11-e6a2c09aab5b",
+    "type": "app",
+    "checked": false
   }
 ]
