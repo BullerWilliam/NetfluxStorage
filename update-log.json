@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.57",
+    "title": "Refresh update details on demand",
+    "markdown": "The Update tab now has a Refresh button that reloads the repository release history and latest version."
+  },
+  {
     "version": "1.2.56",
     "title": "Show updates behind the repository",
     "markdown": "The Update tab now counts releases available on GitHub but not yet saved locally as updates behind."
