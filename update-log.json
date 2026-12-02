@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.59",
+    "title": "Expand themes and playback choices",
+    "markdown": "Netflux adds new gradient themes, higher playback speeds, and clearer Watch Party identity badges."
+  },
+  {
     "version": "1.2.58",
     "title": "Control low-battery warnings",
     "markdown": "Turn low-battery warnings on or off from Settings. The choice is saved on this device."
@@ -132,7 +137,7 @@
   {
     "version": "1.2.32",
     "title": "Increase playback volume",
-    "markdown": "Playback volume now goes to 200%. Premium users can reach 500%, and the saved default volume adjusts to the available limit."
+    "markdown": "Playback volume now goes to 200%, and the saved default volume adjusts to the available limit."
   },
   {
     "version": "1.2.31",
