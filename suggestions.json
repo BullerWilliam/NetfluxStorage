@@ -33,5 +33,12 @@
     "id": "e34d7d92-ac85-47ff-ad11-e6a2c09aab5b",
     "type": "app",
     "checked": false
+  },
+  {
+    "suggestionId": "e56ea149-2f85-4e6a-9778-4fce0f7e7211",
+    "text": "theme user on users list depending on their theme",
+    "id": "2bf2a744-ff62-4992-a8eb-9632fc01018e",
+    "type": "app",
+    "checked": false
   }
 ]
