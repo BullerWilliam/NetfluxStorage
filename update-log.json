@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.56",
+    "title": "Show updates behind the repository",
+    "markdown": "The Update tab now counts releases available on GitHub but not yet saved locally as updates behind."
+  },
+  {
     "version": "1.2.55",
     "title": "Refine update source badge colors",
     "markdown": "The version badges now use deeper green for locally saved releases and deeper red for releases found only in the GitHub history."
