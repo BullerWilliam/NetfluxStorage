@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.53",
+    "title": "Compare local and repository release history",
+    "markdown": "The Update tab now combines releases saved on this device with those available from GitHub, marking local entries in green and repository-only entries in red."
+  },
+  {
     "version": "1.2.52",
     "title": "Keep local controls available to Watch Party guests",
     "markdown": "Watch Party guests can adjust their own volume and subtitles and open Mini Player, while playback remains controlled by the host."
