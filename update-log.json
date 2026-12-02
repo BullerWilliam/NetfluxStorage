@@ -1,0 +1,352 @@
+[
+  {
+    "version": "1.2.52",
+    "title": "Keep local controls available to Watch Party guests",
+    "markdown": "Watch Party guests can adjust their own volume and subtitles and open Mini Player, while playback remains controlled by the host."
+  },
+  {
+    "version": "1.2.51",
+    "title": "Improve player menu contrast",
+    "markdown": "The Settings and Streaming menus now use white text for clearer reading."
+  },
+  {
+    "version": "1.2.50",
+    "title": "Restore interrupted Stream via URL connections",
+    "markdown": "Stream via URL now checks its connection, reconnects when it drops, and refreshes the viewer link when needed."
+  },
+  {
+    "version": "1.2.49",
+    "title": "Keep Watch Party options open",
+    "markdown": "The Watch Party menu now stays available after hosting starts and updates with the party code and member list."
+  },
+  {
+    "version": "1.2.48",
+    "title": "Sync Watch Party playback speed",
+    "markdown": "Everyone watching in a Watch Party now follows the host’s playback speed, and the player bar no longer shows duplicate settings controls."
+  },
+  {
+    "version": "1.2.47",
+    "title": "Unified player settings",
+    "markdown": "Quality, playback speed, subtitles, Watch Party, and Stream via URL now share one themed settings menu with clear submenus."
+  },
+  {
+    "version": "1.2.46",
+    "title": "Sort History by last watched",
+    "markdown": "History now puts the most recently watched titles first."
+  },
+  {
+    "version": "1.2.45",
+    "title": "Keep username setup inside Netflux",
+    "markdown": "The first-run username prompt now appears inside the app and matches your selected theme."
+  },
+  {
+    "version": "1.2.44",
+    "title": "Show when Netflux servers are unavailable",
+    "markdown": "If Netflux cannot connect at startup, it now shows a clear server availability message on a simple black screen."
+  },
+  {
+    "version": "1.2.43",
+    "title": "Use usernames in Watch Parties",
+    "markdown": "Choose a 4–20 character username for your profile. Watch Party chats and the host’s member list show participant usernames."
+  },
+  {
+    "version": "1.2.42",
+    "title": "Keep device version status up to date",
+    "markdown": "Netflux now sends the current app version when it opens so the device’s version status can stay current."
+  },
+  {
+    "version": "1.2.41",
+    "title": "Protect shared viewing with passwords",
+    "markdown": "Hosts can add an optional password to Watch Parties and Stream via URL links. Guests and viewers must enter the password before joining or watching."
+  },
+  {
+    "version": "1.2.40",
+    "title": "Join Watch Parties with numeric codes",
+    "markdown": "Hosts share a numeric code and can see who is connected. Guests cannot change playback with keyboard controls, and Update is disabled when Netflux is current."
+  },
+  {
+    "version": "1.2.39",
+    "title": "Join Watch Parties with short codes",
+    "markdown": "Hosts share a short Cloudflare code, and guests join by entering its three or four words."
+  },
+  {
+    "version": "1.2.38",
+    "title": "Use reachable Watch Party addresses",
+    "markdown": "Public IPv6 addresses are now separated from local-only addresses, with a clear note when guests must share the same local network."
+  },
+  {
+    "version": "1.2.37",
+    "title": "Manage hosting from the player",
+    "markdown": "Open the Watch Party menu from the player to copy your address or stop hosting."
+  },
+  {
+    "version": "1.2.36",
+    "title": "Move the update window",
+    "markdown": "Drag the update progress window to reposition it while Netflux installs an update."
+  },
+  {
+    "version": "1.2.35",
+    "title": "Hide Netflux from Alt+Tab",
+    "markdown": "When you hide Netflux to the tray from a movie or series, its window no longer remains in Alt+Tab. It returns to the list when you show the app again."
+  },
+  {
+    "version": "1.2.34",
+    "title": "Fix update installation",
+    "markdown": "App updates now continue through the setup step without the file attributes error."
+  },
+  {
+    "version": "1.2.33",
+    "title": "Keep audio when playback speeds up",
+    "markdown": "Playback speed changes now raise or lower the audio pitch naturally, keeping the sound audible at higher speeds."
+  },
+  {
+    "version": "1.2.32",
+    "title": "Increase playback volume",
+    "markdown": "Playback volume now goes to 200%. Premium users can reach 500%, and the saved default volume adjusts to the available limit."
+  },
+  {
+    "version": "1.2.31",
+    "title": "Keep watch parties together",
+    "markdown": "The host controls stay separate from chat, guests follow the host into each episode, and playback ends for guests when the host leaves or finishes the series."
+  },
+  {
+    "version": "1.2.30",
+    "title": "Watch movies together",
+    "markdown": "Start or join a Watch Party over IPv6 to watch the same movie or episode in sync, with chat for everyone and playback controls for the host."
+  },
+  {
+    "version": "1.2.29",
+    "title": "Fix subtitle language selection",
+    "markdown": "The subtitle language menu now shows readable language names and themed scrollbars. Stream settings use a matching themed checkbox."
+  },
+  {
+    "version": "1.2.28",
+    "title": "Hide frame capture overlays",
+    "markdown": "Frame mode no longer displays snapshot messages or temporary image details over the movie while sharing."
+  },
+  {
+    "version": "1.2.27",
+    "title": "Play shared videos on tap",
+    "markdown": "Shared videos now begin or pause directly from a tap, and frame captures are only sent to the shared viewer."
+  },
+  {
+    "version": "1.2.26",
+    "title": "Show the active stream link",
+    "markdown": "The stream link and its copy button now reappear whenever the active sharing menu is opened."
+  },
+  {
+    "version": "1.2.25",
+    "title": "Reuse stream links when sharing resumes",
+    "markdown": "A paused share keeps its link available for reuse. Netflux now waits for a new link to respond before showing it."
+  },
+  {
+    "version": "1.2.24",
+    "title": "Load the shared movie page",
+    "markdown": "The shared video page now loads playback correctly and follows Netflux's current position and pause state."
+  },
+  {
+    "version": "1.2.23",
+    "title": "Keep shared playback in sync",
+    "markdown": "The shared page now follows the movie's current playback position and pause state. Tap the screen to pause or resume. Subtitle controls follow the selected app theme."
+  },
+  {
+    "version": "1.2.22",
+    "title": "Fix stream sharing and subtitle controls",
+    "markdown": "Stream sharing now starts without a Windows access denied error. The subtitles menu now has a themed language selector and toggle with clear white text."
+  },
+  {
+    "version": "1.2.21",
+    "title": "Keep shared stream links connected",
+    "markdown": "Shared stream pages now stay available through the tunnel while viewers watch the movie or episode."
+  },
+  {
+    "version": "1.2.20",
+    "title": "Send individual images in frame mode",
+    "markdown": "Frame mode now sends still images from the active player to the shared page. Turn it off to stream the movie as video segments."
+  },
+  {
+    "version": "1.2.19",
+    "title": "Share the current movie with a link",
+    "markdown": "The player can now create a temporary web link for the current movie or episode. Viewers can pause and resume Netflux remotely."
+  },
+  {
+    "version": "1.2.18",
+    "title": "Use C and K player shortcuts",
+    "markdown": "Press C in the player to turn captions on or off, and press K to pause or resume playback. Captions begin searching automatically when needed."
+  },
+  {
+    "version": "1.2.17",
+    "title": "Refresh the Netflux app icon",
+    "markdown": "The executable and notification area now use a crisp red Poppins Bold N mark with transparent background and multiple Windows icon sizes."
+  },
+  {
+    "version": "1.2.16",
+    "title": "Record movie and series starts",
+    "markdown": "Netflux now sends a watch notification with this device's UUID and the movie or parent series ID when playback starts."
+  },
+  {
+    "version": "1.2.15",
+    "title": "Organize suggestion inputs",
+    "markdown": "The suggestion form now separates category selection, IMDb lookup, and the name field, with labels that match the selected suggestion type."
+  },
+  {
+    "version": "1.2.14",
+    "title": "Theme the VPN checkbox and quit with Escape",
+    "markdown": "The privacy reminder checkbox now uses the selected theme, and pressing Escape while the Quit Netflux prompt is open confirms the quit."
+  },
+  {
+    "version": "1.2.13",
+    "title": "Use the Netflux logo in the tray",
+    "markdown": "The notification area icon is now generated from the app's Netflux logo at common Windows icon sizes for a consistent tray appearance."
+  },
+  {
+    "version": "1.2.12",
+    "title": "Hide the floating player controls with F1",
+    "markdown": "Pressing F1 also collapses the player overlay hosted above VLC's video surface, so the title and timeline disappear with the app. The overlay is restored when Netflux is shown again."
+  },
+  {
+    "version": "1.2.11",
+    "title": "Hide the whole app when pressing F1",
+    "markdown": "F1 now queues the hide or restore action after the native hotkey callback finishes, so the main window, video, title, timeline, controls, popups, and mini-player hide together. Playback pauses before the app is hidden."
+  },
+  {
+    "version": "1.2.10",
+    "title": "Hide every player surface with the app",
+    "markdown": "Pressing F1 pauses playback, collapses the VLC video surface, closes player popups, and hides the mini-player overlay together with the main window. Showing Netflux restores the player surface."
+  },
+  {
+    "version": "1.2.9",
+    "title": "Hide playback with the app",
+    "markdown": "Pressing F1 pauses movie or series playback and hides the entire app, including the separate mini player overlay. Playback stays paused when Netflux is shown again."
+  },
+  {
+    "version": "1.2.8",
+    "title": "Use each title's primary genre",
+    "markdown": "Movies and series use only the first genre listed in their genres array in the catalog, and the genre filter reflects that selection."
+  },
+  {
+    "version": "1.2.7",
+    "title": "Show every catalog genre",
+    "markdown": "The genre filter keeps genre assignments from every movie and series catalog, including when multiple catalogs define genres for the same title."
+  },
+  {
+    "version": "1.2.6",
+    "title": "Remove old WebView data beside the app",
+    "markdown": "Netflux removes the legacy Netflux.exe.WebView2 folder beside the app when it starts. Current WebView data stays in your user app data folder."
+  },
+  {
+    "version": "1.2.5",
+    "title": "Keep WebView data out of the app folder",
+    "markdown": "Netflux stores WebView2 browser data in your user app data folder instead of creating a WebView2 folder beside the app executable."
+  },
+  {
+    "version": "1.2.4",
+    "title": "Ping servers from Settings",
+    "markdown": "Use the Ping servers button in Settings to send a server check with this device's UUID. The button has a two second cooldown."
+  },
+  {
+    "version": "1.2.3",
+    "title": "Keep online presence current",
+    "markdown": "Netflux reports this device as online when the app opens and refreshes its presence every minute while the app is running."
+  },
+  {
+    "version": "1.2.2",
+    "title": "Make browsing smoother",
+    "markdown": "Search waits for a brief pause before refreshing results, and tab changes reuse movie cards that remain visible. Unknown movie runtimes stay unknown while the intro plays. Player controls and tooltips also match the selected theme."
+  },
+  {
+    "version": "1.2.1",
+    "title": "Install updates reliably",
+    "markdown": "Netflux now applies updates with a bundled updater that does not depend on an installed .NET command, and safely restores the previous app if replacement fails."
+  },
+  {
+    "version": "1.1.102",
+    "title": "Choose English, then Danish subtitles by default",
+    "markdown": "Netflux now preselects English subtitles when available, falls back to Danish, then chooses a UIndex subtitle or the first available option. Subtitles stay off until you enable them."
+  },
+  {
+    "version": "1.1.101",
+    "title": "Prefer English subtitles from UIndex",
+    "markdown": "Netflux now preselects an available English UIndex subtitle, keeps subtitles off until you enable them, and otherwise chooses an English option when one is available."
+  },
+  {
+    "version": "1.1.100",
+    "title": "Find subtitles for movies and episodes",
+    "markdown": "Movies and episodes can now find subtitles by IMDb ID or title, choose from multiple languages, and turn subtitles on or off in the player."
+  },
+  {
+    "version": "1.1.99",
+    "title": "Refresh the Netflux branding",
+    "markdown": "The NETFLUX name now uses bold red Poppins lettering on the app and its startup and update screens."
+  },
+  {
+    "version": "1.1.98",
+    "title": "Keep movies playing after the intro",
+    "markdown": "Netflux now handles playback events from the correct video session, so movies continue after the intro instead of stopping."
+  },
+  {
+    "version": "1.1.97",
+    "title": "Improve playback troubleshooting",
+    "markdown": "Netflux can record playback startup details during troubleshooting to help identify why a movie stops before it plays."
+  },
+  {
+    "version": "1.1.96",
+    "title": "Prepare video segments before playback",
+    "markdown": "Movies and episodes now warm their starting video segment before playback so they do not stop after the intro."
+  },
+  {
+    "version": "1.1.95",
+    "title": "Smooth the intro-to-movie handoff",
+    "markdown": "The player now finishes preparing its video surface before starting the movie after the intro."
+  },
+  {
+    "version": "1.1.94",
+    "title": "Make the intro-to-movie transition reliable",
+    "markdown": "Movies and episodes now switch to a fresh playback session after the Netflux intro, avoiding a stop at the end of the intro."
+  },
+  {
+    "version": "1.1.93",
+    "title": "Resume from any saved playback time",
+    "markdown": "Resume options now appear after any saved progress greater than zero seconds."
+  },
+  {
+    "version": "1.1.92",
+    "title": "Start movies cleanly after the intro",
+    "markdown": "Movies and episodes now transition from the Netflux intro into playback without getting left paused."
+  },
+  {
+    "version": "1.1.91",
+    "title": "Share settings across Netflux tools",
+    "markdown": "Netflux now keeps your settings, library, and device identity in shared user app data and moves existing information from its old location."
+  },
+  {
+    "version": "1.1.90",
+    "title": "Resume after stopping TV playback",
+    "markdown": "Returning playback from a TV now starts the movie at the time reached on the TV."
+  },
+  {
+    "version": "1.1.89",
+    "title": "Keep playback time in sync",
+    "markdown": "The player now shows the video’s actual position when a stream cannot resume at its saved point."
+  },
+  {
+    "version": "1.1.88",
+    "title": "Improve TV casting",
+    "markdown": "TV casting now shows a steadily advancing playback time, keeps the local player controls clear, and lists nearby devices more reliably."
+  },
+  {
+    "version": "1.1.87",
+    "title": "Keep TV playback in sync",
+    "markdown": "Casting now starts from the current movie position, avoids a false playback error on the PC, and stops the TV playback when you close the player or return playback to Netflux."
+  },
+  {
+    "version": "1.1.86",
+    "title": "Show loading progress while titles load",
+    "markdown": "A centered Netflux loading screen now stays visible while the movie and series library loads."
+  },
+  {
+    "version": "1.1.85",
+    "title": "Make app updates easier to follow",
+    "markdown": "Netflux shows update progress in a compact loading window while it downloads and installs a verified update."
+  }
+]
