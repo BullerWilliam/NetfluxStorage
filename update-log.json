@@ -348,5 +348,655 @@
     "version": "1.1.85",
     "title": "Make app updates easier to follow",
     "markdown": "Netflux shows update progress in a compact loading window while it downloads and installs a verified update."
+  },
+  {
+    "version": "1.1.84",
+    "title": "Use one IMDb ID for all episodes in a series",
+    "markdown": "Episodes now share their series IMDb ID, with each stream selected by season and episode."
+  },
+  {
+    "version": "1.1.83",
+    "title": "Load every series episode from its IMDb ID",
+    "markdown": "Episodes can now use the series IMDb ID to find their stream when individual episodes do not list a video source."
+  },
+  {
+    "version": "1.1.82",
+    "title": "Keep next episode controls working",
+    "markdown": "The next episode action works in the mini player without closing Netflux, and it stays available in the full player while another episode remains."
+  },
+  {
+    "version": "1.1.81",
+    "title": "Keep the next episode button available",
+    "markdown": "The next episode action now stays visible in the full player whenever another series episode is available."
+  },
+  {
+    "version": "1.1.80",
+    "title": "Continue to the next episode smoothly",
+    "markdown": "Choosing the next episode in the player now continues playback without reopening the privacy recommendation."
+  },
+  {
+    "version": "1.1.79",
+    "title": "Resume a series where you stopped",
+    "markdown": "Netflux remembers your latest episode and position for each series. Resume from there or restart the series from its first episode."
+  },
+  {
+    "version": "1.1.78",
+    "title": "Improve the mini player next episode button",
+    "markdown": "The next episode action now sits at the bottom center of the mini player with a smaller label that fits more comfortably."
+  },
+  {
+    "version": "1.1.77",
+    "title": "Use IMDb IDs for series streams",
+    "markdown": "Series episodes can now use the series IMDb ID to find the matching season and episode stream."
+  },
+  {
+    "version": "1.1.76",
+    "title": "Fix posters appearing blank",
+    "markdown": "Poster cards now use their visible card area to start image loading, so artwork can appear before the image itself has loaded."
+  },
+  {
+    "version": "1.1.75",
+    "title": "Load posters as you browse",
+    "markdown": "Movie and series artwork loads when cards enter view and is released after cards stay offscreen. Suggestion and search artwork follows the same on-screen behavior."
+  },
+  {
+    "version": "1.1.74",
+    "title": "Set a default playback volume",
+    "markdown": "Choose the starting volume for new movies and episodes in Settings. Netflux saves your preference automatically."
+  },
+  {
+    "version": "1.1.73",
+    "title": "Choose playback speed",
+    "markdown": "Set movie and episode playback from 0.25× to 5× using the speed menu beside Quality."
+  },
+  {
+    "version": "1.1.72",
+    "title": "Match player button hover colors to the theme",
+    "markdown": "Player controls now use the selected theme’s hover color instead of turning grey when hovered or pressed."
+  },
+  {
+    "version": "1.1.71",
+    "title": "Mute from the player controls",
+    "markdown": "Click the volume icon to mute playback, then click it again to restore your previous volume."
+  },
+  {
+    "version": "1.1.70",
+    "title": "Improve Cast picker readability",
+    "markdown": "The device search status is now white for easier reading, and the Refresh button follows the selected theme color."
+  },
+  {
+    "version": "1.1.69",
+    "title": "Improve the cast controls",
+    "markdown": "The Cast button now uses the Miracast icon and matches the player controls. The device picker layout keeps its title, refresh button, and device list readable."
+  },
+  {
+    "version": "1.1.68",
+    "title": "Cast movies to nearby devices",
+    "markdown": "Use the Cast button in the player to find compatible TVs and devices on your network, start playback there, or return playback to this device."
+  },
+  {
+    "version": "1.0.0",
+    "title": "Browse and watch",
+    "markdown": "Find movies, read their details, and start watching from [Home](tab:Home)."
+  },
+  {
+    "version": "1.0.1",
+    "title": "Your library stays connected",
+    "markdown": "Your saved lists and suggestions now stay associated with your device between visits."
+  },
+  {
+    "version": "1.0.2",
+    "title": "Share your ideas",
+    "markdown": "Suggest a movie, app, or series and keep track of your ideas in [Suggestions](tab:Suggestions)."
+  },
+  {
+    "version": "1.0.3",
+    "title": "Series playback",
+    "markdown": "Browse seasons, choose an episode, and continue to the next episode when one ends."
+  },
+  {
+    "version": "1.0.4",
+    "title": "More ways to personalize Netflux",
+    "markdown": "Choose light, dark, system, gradient, or custom colors in [Settings](tab:Settings)."
+  },
+  {
+    "version": "1.0.5",
+    "title": "Favorites and watch lists",
+    "markdown": "Save favorite movies, series, and collections, then find them in [Favorites](tab:Favorites). Keep a separate [Watch Later](tab:Watch%20Later) list, too."
+  },
+  {
+    "version": "1.0.6",
+    "title": "Find IMDb titles for ideas",
+    "markdown": "Search IMDb as you type, view artwork and release years, and connect the right movie or series to your suggestion."
+  },
+  {
+    "version": "1.0.7",
+    "title": "Manage your suggestions",
+    "markdown": "Review ideas by category, see when one is completed, and edit or remove suggestions from [Suggestions](tab:Suggestions). Matching IMDb titles show their artwork and details."
+  },
+  {
+    "version": "1.0.8",
+    "title": "Make your own collections",
+    "markdown": "Group movies and series together, rename a collection, and add or remove titles in [Collections](tab:Collections)."
+  },
+  {
+    "version": "1.0.9",
+    "title": "Share collections",
+    "markdown": "Share a collection with a link or code, and bring a shared collection into your library."
+  },
+  {
+    "version": "1.0.10",
+    "title": "Easier collection organizing",
+    "markdown": "Collections are easier to browse and expand. Add several titles from search without closing the picker, or remove a title directly from its card."
+  },
+  {
+    "version": "1.0.11",
+    "title": "A smoother start to watching",
+    "markdown": "Movies and episodes now begin with the Netflux intro, and the displayed runtime includes it."
+  },
+  {
+    "version": "1.0.12",
+    "title": "Share a title",
+    "markdown": "Copy a share link for a movie or series from its details page."
+  },
+  {
+    "version": "1.0.13",
+    "title": "Open Netflux links directly",
+    "markdown": "Open a movie, series, episode, or supported section directly from a Netflux link. Playback can resume where you left off."
+  },
+  {
+    "version": "1.0.14",
+    "title": "Links return to your open app",
+    "markdown": "Opening a Netflux link now brings the existing app window forward instead of opening a duplicate."
+  },
+  {
+    "version": "1.0.15",
+    "title": "Player and close controls",
+    "markdown": "Player actions are easier to recognize, playback starts at full volume, the handoff from the intro is smoother, and the close prompt is simpler."
+  },
+  {
+    "version": "1.0.16",
+    "title": "More consistent themes",
+    "markdown": "Theme colors now carry through cards, collections, buttons, and menus. Choose custom solid or gradient colors in [Settings](tab:Settings)."
+  },
+  {
+    "version": "1.0.17",
+    "title": "More reliable posters",
+    "markdown": "Movie and series posters now appear more reliably while browsing the library."
+  },
+  {
+    "version": "1.0.18",
+    "title": "Theme colors stay consistent",
+    "markdown": "Your selected colors now remain consistent when Netflux starts and when you switch themes."
+  },
+  {
+    "version": "1.0.19",
+    "title": "Updated Netflux look",
+    "markdown": "The Netflux logo and loading screen now have a cleaner, more consistent presentation."
+  },
+  {
+    "version": "1.0.20",
+    "title": "Clearer episode details",
+    "markdown": "Season and episode information now appears under the title while you watch."
+  },
+  {
+    "version": "1.0.21",
+    "title": "A personal welcome",
+    "markdown": "Set your preferred name in [Settings](tab:Settings) and see a welcome message when Netflux opens."
+  },
+  {
+    "version": "1.0.22",
+    "title": "About Netflux",
+    "markdown": "Learn about Netflux and jump to other sections from the new [About](tab:About) page."
+  },
+  {
+    "version": "1.0.23",
+    "title": "A clearer About page",
+    "markdown": "The About page is easier to read, with useful links beside the features they describe and clearer tab highlighting."
+  },
+  {
+    "version": "1.0.24",
+    "title": "Update history",
+    "markdown": "Browse Netflux changes by version and jump to sections such as [Home](tab:Home), [Suggestions](tab:Suggestions), [Collections](tab:Collections), and [Settings](tab:Settings)."
+  },
+  {
+    "version": "1.0.25",
+    "title": "Clearer update notes",
+    "markdown": "Update notes now focus on changes and fixes you can see in the app."
+  },
+  {
+    "version": "1.0.26",
+    "title": "See your Netflux version",
+    "markdown": "Your current Netflux version is now easy to find in the Update Log."
+  },
+  {
+    "version": "1.0.27",
+    "title": "Update Netflux from the app",
+    "markdown": "Get the latest Netflux release from the Update Log and return to the app when it is ready."
+  },
+  {
+    "version": "1.0.28",
+    "title": "See completed suggestions",
+    "markdown": "Netflux now lets you know when an idea is completed. Movie and series suggestions show matching IMDb artwork and details when available."
+  },
+  {
+    "version": "1.0.29",
+    "title": "A quieter first launch",
+    "markdown": "Netflux now opens without an update notice the first time. Later updates show a concise **Update complete** message."
+  },
+  {
+    "version": "1.0.30",
+    "title": "User-focused update notes",
+    "markdown": "Update history now describes visible improvements and fixes in plain language."
+  },
+  {
+    "version": "1.0.31",
+    "title": "Update Log icon",
+    "markdown": "The Update Log now has a clearer document icon."
+  },
+  {
+    "version": "1.0.32",
+    "title": "Windows Update icon",
+    "markdown": "The Update Log tab now uses the Windows Update icon."
+  },
+  {
+    "version": "1.0.33",
+    "title": "Connection check at startup",
+    "markdown": "Netflux now checks your connection before opening. If internet access is unavailable, it explains why your library could not load."
+  },
+  {
+    "version": "1.0.34",
+    "title": "Suggestions match your theme",
+    "markdown": "Suggestion cards, IMDb results, and suggestion windows now follow your selected colors."
+  },
+  {
+    "version": "1.0.35",
+    "title": "More balanced collection buttons",
+    "markdown": "Collection actions now use colors that stay comfortable to look at across themes."
+  },
+  {
+    "version": "1.0.36",
+    "title": "A clearer Update section",
+    "markdown": "The Update section has a shorter name and a cleaner layout for your current version and recent changes."
+  },
+  {
+    "version": "1.0.37",
+    "title": "Check for new versions",
+    "markdown": "Netflux now shows the latest available version and asks before installing an update."
+  },
+  {
+    "version": "1.0.38",
+    "title": "A clearer Update page",
+    "markdown": "The Update page now groups its update action and version details at the top."
+  },
+  {
+    "version": "1.0.39",
+    "title": "Featured movies and series",
+    "markdown": "See titles highlighted by Netflux in a featured section at the top of [Home](tab:Home)."
+  },
+  {
+    "version": "1.0.40",
+    "title": "Featured titles below Home details",
+    "markdown": "Featured titles now appear beneath the Home heading and library count."
+  },
+  {
+    "version": "1.0.41",
+    "title": "More reliable featured picks",
+    "markdown": "Featured titles now appear more reliably when the highlighted list is updated."
+  },
+  {
+    "version": "1.0.42",
+    "title": "Compact featured cards",
+    "markdown": "Featured movie and series cards now take up less space at the top of Home."
+  },
+  {
+    "version": "1.0.43",
+    "title": "Featured section stands apart",
+    "markdown": "The featured section now has a distinct background so its movie and series cards are easier to pick out."
+  },
+  {
+    "version": "1.0.44",
+    "title": "Series playback and themed controls",
+    "markdown": "Start a series from its card and continue from your latest episode progress. The season selector and movie actions now follow your theme."
+  },
+  {
+    "version": "1.1.0",
+    "title": "Clearer season and download controls",
+    "markdown": "Season names now display clearly, and the Download button has a clearer icon and more room for its label."
+  },
+  {
+    "version": "1.1.1",
+    "title": "More consistent playback and settings",
+    "markdown": "The episode list and device ID now follow your theme, and playback actions have clearer colors and sizing."
+  },
+  {
+    "version": "1.1.2",
+    "title": "Stable close prompt colors",
+    "markdown": "The close prompt keeps its intended button colors when you switch between themes."
+  },
+  {
+    "version": "1.1.3",
+    "title": "Consistent Ocean close prompt",
+    "markdown": "The close prompt now returns to its Ocean theme colors when you switch away and back."
+  },
+  {
+    "version": "1.1.4",
+    "title": "Restore close prompt colors",
+    "markdown": "The close prompt now keeps its intended Ocean button colors after switching between themes."
+  },
+  {
+    "version": "1.1.5",
+    "title": "Consistent close prompt colors",
+    "markdown": "The close prompt now applies the selected theme’s button colors whenever the theme changes."
+  },
+  {
+    "version": "1.1.6",
+    "title": "Theme colors stay in sync",
+    "markdown": "The close prompt colors stay consistent, and the featured section follows your selected theme."
+  },
+  {
+    "version": "1.1.7",
+    "title": "Theme settings use your colors",
+    "markdown": "The custom theme panel and close prompt now use your selected theme colors from startup."
+  },
+  {
+    "version": "1.1.8",
+    "title": "Featured titles and easier updates",
+    "markdown": "Home highlights the featured catalog, and Settings shows the latest version with a clear update prompt."
+  },
+  {
+    "version": "1.1.9",
+    "title": "Fresh featured additions",
+    "markdown": "Home now picks up newly featured movies and series on startup and refresh."
+  },
+  {
+    "version": "1.1.10",
+    "title": "A transparent Netflux icon",
+    "markdown": "The Netflux app icon now has a transparent background and a bold red N."
+  },
+  {
+    "version": "1.1.11",
+    "title": "Add titles to collections",
+    "markdown": "Collection changes now use your device account so adding, removing, and renaming titles works reliably."
+  },
+  {
+    "version": "1.1.12",
+    "title": "Delete collections",
+    "markdown": "Remove collections you no longer need with a confirmation step."
+  },
+  {
+    "version": "1.1.13",
+    "title": "Use the collection delete service",
+    "markdown": "The collection delete action now uses the service that manages shared Netflux collections."
+  },
+  {
+    "version": "1.1.14",
+    "title": "Refresh new collections",
+    "markdown": "New collections now appear in your library as soon as they are created."
+  },
+  {
+    "version": "1.1.15",
+    "title": "Clearer scrollbars",
+    "markdown": "Scrollbars in collection search, Settings, and Suggestions now match your selected theme."
+  },
+  {
+    "version": "1.1.16",
+    "title": "A themed suggestion menu",
+    "markdown": "The suggestion Edit and Remove menu now matches your selected theme."
+  },
+  {
+    "version": "1.1.17",
+    "title": "Accent colored button hover text",
+    "markdown": "Button labels and icons now use your theme accent color while hovered."
+  },
+  {
+    "version": "1.1.18",
+    "title": "A privacy reminder before playback",
+    "markdown": "Netflux now shows a brief VPN recommendation before each movie or episode starts."
+  },
+  {
+    "version": "1.1.19",
+    "title": "Open Netflux with a run link",
+    "markdown": "Open Netflux directly with a simple netflux://run link."
+  },
+  {
+    "version": "1.1.20",
+    "title": "Clear custom theme mode choices",
+    "markdown": "Choose Gradient or Solid as a text option, with color swatches reserved for the actual colors."
+  },
+  {
+    "version": "1.1.21",
+    "title": "Keep custom color previews accurate",
+    "markdown": "Custom solid and gradient color previews now stay in sync when Netflux opens and when colors are changed."
+  },
+  {
+    "version": "1.1.22",
+    "title": "Clearer next episode details",
+    "markdown": "The next episode button now shows how many episodes remain and when playback moves into another season."
+  },
+  {
+    "version": "1.1.23",
+    "title": "Escape controls playback",
+    "markdown": "Press Escape once to pause playback, then press it again to close the player."
+  },
+  {
+    "version": "1.1.24",
+    "title": "Hide and show Netflux with F1",
+    "markdown": "Press F1 from anywhere to hide Netflux to the system tray or bring it back. Use the tray menu to show or close the app."
+  },
+  {
+    "version": "1.1.25",
+    "title": "Prevent duplicate windows",
+    "markdown": "Opening Netflux again no longer interrupts your current session. Netflux links still open in the running app."
+  },
+  {
+    "version": "1.1.26",
+    "title": "A player that stays out of the way",
+    "markdown": "Keep a movie or episode in a compact, movable mini player with quick playback controls. Netflux remembers its size and position for next time."
+  },
+  {
+    "version": "1.1.27",
+    "title": "A remembered privacy choice",
+    "markdown": "Choose “Don't show this again” on the VPN reminder to skip it on future playback."
+  },
+  {
+    "version": "1.1.28",
+    "title": "Choose your stream quality",
+    "markdown": "Movies and episodes with a media ID now play from their available HLS streams, with a quality selector in the player."
+  },
+  {
+    "version": "1.1.67",
+    "title": "Use consistent button hover styling",
+    "markdown": "The Update complete message now uses the same hover behavior as other buttons while keeping its label readable."
+  },
+  {
+    "version": "1.1.66",
+    "title": "Keep button labels readable on hover",
+    "markdown": "Buttons now keep their chosen text color while hovered, including buttons on accent-colored backgrounds."
+  },
+  {
+    "version": "1.1.65",
+    "title": "Keep the update message button readable",
+    "markdown": "The Close button in the Update complete message keeps its white text visible on hover."
+  },
+  {
+    "version": "1.1.64",
+    "title": "Show the startup screen sooner",
+    "markdown": "Netflux now displays its loading screen before opening the full library window."
+  },
+  {
+    "version": "1.1.63",
+    "title": "Low battery warning",
+    "markdown": "Netflux warns when your battery drops to 10% or lower, or when charging stops while the battery is low."
+  },
+  {
+    "version": "1.1.62",
+    "title": "Download media ID movies",
+    "markdown": "Movies and episodes with a media ID can now be downloaded using a fresh stream and the selected quality."
+  },
+  {
+    "version": "1.1.61",
+    "title": "Match the mini player button to your theme",
+    "markdown": "The player’s mini player toggle now uses the same themed surface and hover treatment as the Quality button."
+  },
+  {
+    "version": "1.1.60",
+    "title": "Keep your place after closing Netflux",
+    "markdown": "Quitting Netflux after closing a movie no longer resets that movie’s saved position."
+  },
+  {
+    "version": "1.1.59",
+    "title": "Resume movies from your saved place",
+    "markdown": "The movie card’s play button now resumes from your latest saved position, even when the saved runtime differs from the catalog runtime."
+  },
+  {
+    "version": "1.1.58",
+    "title": "Adjust volume across the bar",
+    "markdown": "Click or drag anywhere on the volume bar to set your playback volume."
+  },
+  {
+    "version": "1.1.57",
+    "title": "Theme the playback sliders",
+    "markdown": "The volume level and playback position now use the selected theme accent, with a visible marker showing your place in the video."
+  },
+  {
+    "version": "1.1.56",
+    "title": "Keep mini player controls visible",
+    "markdown": "The mini player’s play and pause symbol stays visible while its button is hovered."
+  },
+  {
+    "version": "1.1.55",
+    "title": "Escape works after closing a movie",
+    "markdown": "Keyboard focus returns to Netflux after closing the player, so Escape can immediately open the quit prompt."
+  },
+  {
+    "version": "1.1.54",
+    "title": "Mini player follows your theme",
+    "markdown": "Mini player actions now use the selected theme colors, including the main playback control."
+  },
+  {
+    "version": "1.1.53",
+    "title": "Reliable mini player pause and resume",
+    "markdown": "Pause and resume now follow the latest player command, so a delayed pause callback cannot prevent playback from resuming."
+  },
+  {
+    "version": "1.1.52",
+    "title": "Mini player preserves the full picture",
+    "markdown": "The full video now fits inside the mini player without clipping, while any unused space remains black."
+  },
+  {
+    "version": "1.1.51",
+    "title": "Mini player scales video to its viewport",
+    "markdown": "The mini player now scales the picture to use its available space while keeping it fully inside the window and preserving its shape."
+  },
+  {
+    "version": "1.1.50",
+    "title": "Video stays inside the mini player",
+    "markdown": "Mini player video scales up to fit without stretching, cropping, or extending beyond the window."
+  },
+  {
+    "version": "1.1.49",
+    "title": "Mini player fills more of the window",
+    "markdown": "The mini player now scales video proportionally to reduce black bars, trimming the edges when the window shape differs."
+  },
+  {
+    "version": "1.1.48",
+    "title": "Mini player keeps video proportions",
+    "markdown": "Resizing the mini player now preserves the video proportions, with black space filling any extra room."
+  },
+  {
+    "version": "1.1.47",
+    "title": "Mini player controls fit the window",
+    "markdown": "The mini player controls now line up with the video window at its compact size."
+  },
+  {
+    "version": "1.1.46",
+    "title": "Interactive mini player",
+    "markdown": "Mini player controls now stay above the video, and you can move the window by dragging it or resize it from the bottom-right corner."
+  },
+  {
+    "version": "1.1.45",
+    "title": "Quality control beside playback",
+    "markdown": "The Quality button now sits at the right end of the control row below the timeline."
+  },
+  {
+    "version": "1.1.44",
+    "title": "Mini player hover and resize controls",
+    "markdown": "Mini player controls now appear when the pointer is over the player, and the bottom-right corner is easier to drag for resizing."
+  },
+  {
+    "version": "1.1.43",
+    "title": "Quality choices load during the intro",
+    "markdown": "Media ID quality options now begin loading while the Netflux intro plays, so they are ready sooner."
+  },
+  {
+    "version": "1.1.42",
+    "title": "Centered mini player controls",
+    "markdown": "Mini player controls are centered and appear on hover, and the regular player’s playback and quality buttons now match its back button."
+  },
+  {
+    "version": "1.1.41",
+    "title": "Clean quality menu corners",
+    "markdown": "The Quality menu now has clean rounded corners while keeping its themed background solid."
+  },
+  {
+    "version": "1.1.40",
+    "title": "Accurate playback time and controls",
+    "markdown": "Media ID movies now show their full runtime instead of the first few buffered seconds, and the Quality button sits at the lower-right of the player."
+  },
+  {
+    "version": "1.1.39",
+    "title": "A themed quality menu",
+    "markdown": "Open stream quality choices from the bottom-right Effects button in a menu that matches your theme."
+  },
+  {
+    "version": "1.1.38",
+    "title": "Show quality controls sooner",
+    "markdown": "Media ID movies and episodes now show the quality control as soon as playback opens."
+  },
+  {
+    "version": "1.1.37",
+    "title": "Keep your place when changing quality",
+    "markdown": "Changing stream quality now keeps your current playback position and timeline."
+  },
+  {
+    "version": "1.1.36",
+    "title": "Play media ID streams reliably",
+    "markdown": "Movies and episodes with a media ID now play their video segments correctly."
+  },
+  {
+    "version": "1.1.35",
+    "title": "Play media ID streams reliably",
+    "markdown": "Movies and episodes with a media ID now load every video quality and its segments correctly."
+  },
+  {
+    "version": "1.1.34",
+    "title": "Play media ID streams reliably",
+    "markdown": "Movies and episodes with a media ID now open their video stream correctly after the intro."
+  },
+  {
+    "version": "1.1.33",
+    "title": "Keep playback controls in sync",
+    "markdown": "The player now ignores late pause signals from the intro when a movie or episode stream has already started."
+  },
+  {
+    "version": "1.1.32",
+    "title": "Smoother media ID playback",
+    "markdown": "Movies and episodes with a media ID now start cleanly after the Netflux intro and avoid getting stuck on a black player screen."
+  },
+  {
+    "version": "1.1.31",
+    "title": "Fix media ID stream requests",
+    "markdown": "Movies and episodes with a media ID now load the stream player correctly and use its fresh API token to find available video quality options."
+  },
+  {
+    "version": "1.1.30",
+    "title": "More reliable media ID playback",
+    "markdown": "Movies and episodes with a media ID now keep their signed stream session when loading video, and explain when the stream service rejects a request."
+  },
+  {
+    "version": "1.1.29",
+    "title": "More reliable media ID playback",
+    "markdown": "Media ID movies and episodes now keep playback working across stream qualities, with clearer messages when a stream cannot be reached."
   }
 ]
