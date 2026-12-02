@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.60",
+    "title": "Toggle captions directly from the player",
+    "markdown": "Press C to toggle captions without opening a menu. Netflux prefers English, then Danish, and otherwise chooses the first available option; captions stay off when none are found."
+  },
+  {
     "version": "1.2.59",
     "title": "Expand themes and playback choices",
     "markdown": "Netflux adds new gradient themes, higher playback speeds, and clearer Watch Party identity badges."
