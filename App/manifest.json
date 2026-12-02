@@ -1,7 +1,7 @@
 {
   "file": "Netflux.exe",
   "size": 607965795,
-  "sha256": "9eeedd5b361a91fe7120c6e8a6f1ac81a320355fc2429c80c95b2e6b6e1c87d6",
+  "sha256": "4e9bcb4def0ad05c18d75a94b9e8cc6c23a36aacc9537fec3a378230f78467fa",
   "chunkSize": 8388608,
   "chunks": [
     {
@@ -12,7 +12,7 @@
     {
       "file": "part-001.bin",
       "size": 8388608,
-      "sha256": "7ef2838f5efb42a0e91531969278446c3afa937ad38bf7fb1e0f07c81753f4a3"
+      "sha256": "c0499a48bad820e58ce9d09267ba733e9abd18c2079dae7068ae1227760178ba"
     },
     {
       "file": "part-002.bin",
@@ -197,87 +197,87 @@
     {
       "file": "part-038.bin",
       "size": 8388608,
-      "sha256": "88b740bfb5def6bee06497a086474d3f4db9a3712c2b18ed994ab7d22b82da73"
+      "sha256": "ca4fb4a6e8311d790b72b3f4c9e4b53f85cfe97e539a2d16b4c3d7fde83cb5b2"
     },
     {
       "file": "part-039.bin",
       "size": 8388608,
-      "sha256": "503ad66bda6555f3f833410d8cfa739088dc1f9c96130b5ed7794122db45cc6d"
+      "sha256": "ef04b96f819129a88b1de07610ad8c378177b7d6ee712cf7c80c5e84b2cd5708"
     },
     {
       "file": "part-040.bin",
       "size": 8388608,
-      "sha256": "b46ad369da87b76ed9e4451e7b2b69732d3064b2f281251b5162aa272285774d"
+      "sha256": "10ee9d2c33ff13a4b62da73fef82113c6e811fe65359b8b48e695934bb4b95c4"
     },
     {
       "file": "part-041.bin",
       "size": 8388608,
-      "sha256": "97972049e303adc21b52175e39c27a49a7db7ec12b3237e2637dd532fa2971bf"
+      "sha256": "e31fb3f7c2e46f801dbf1676cb04e4b4757f06b33405a010da2dc6d92fdf898a"
     },
     {
       "file": "part-042.bin",
       "size": 8388608,
-      "sha256": "80eb96175da31a5c954687d32a3d23e40236cebb6b48fa2b991297ec28fd246d"
+      "sha256": "96488e5c09785976bda22fd2d8a898436e9b73047f8eb671aaf56130596d96a5"
     },
     {
       "file": "part-043.bin",
       "size": 8388608,
-      "sha256": "b4019ee1ed968bf24b60a50cf5fde1746a496526809e1fe8b828ad8fb2a44eea"
+      "sha256": "8bc12bbe9c577616eac0f771cece11bdc9147563bd518a79714ab88c478daa88"
     },
     {
       "file": "part-044.bin",
       "size": 8388608,
-      "sha256": "952c38aab4003a55d7b9934a3139530a13a12c0d7c2a9f4425f9c55e06472132"
+      "sha256": "0d2b133b31997978541596c4a50b1e8c062f5e9c4e2bfc12edb6177756fbc00a"
     },
     {
       "file": "part-045.bin",
       "size": 8388608,
-      "sha256": "f50fca16e6bff676d44bc8e1f59599206cf4e2415530ec3b76683d329220c4b1"
+      "sha256": "fee18e2359c6c300dcfcc29c44d6deff4f1a492410cee712a56ec33164593868"
     },
     {
       "file": "part-046.bin",
       "size": 8388608,
-      "sha256": "ca5ffdf0585b391b1cabbd669e42cb136ec0ae09bca331e741b27e8744d6a160"
+      "sha256": "e3a9fcd53720c97cdde77c65eb2f6b99a01c9ccc29eb9cd31872364f6579ddfd"
     },
     {
       "file": "part-047.bin",
       "size": 8388608,
-      "sha256": "facd6e6fd1778f8cc1add280f2c6db4d4597083b1eb2af846886a5e3c2344209"
+      "sha256": "7dcaf9f60e67e5bc1b58d2584565ca04f13b6d265ce1953f077ec1b5e9ad1eb2"
     },
     {
       "file": "part-048.bin",
       "size": 8388608,
-      "sha256": "bd82505fcf87cc672ac05765fa8afd5cc11c32a59f2e00391d176309d2edef2f"
+      "sha256": "ab4505f60c7e1db89b41e4e2b9219d9f885d1a159daed9c0fe5a4fe2c12895df"
     },
     {
       "file": "part-049.bin",
       "size": 8388608,
-      "sha256": "8e9f829f7100c63c7bd70a7bc3f7a9409d409b46522084e1b55ac8cb344dd3b0"
+      "sha256": "08c02917b91cff06a67f597737c6ac82673b92901bec3b140442217f8219fa1e"
     },
     {
       "file": "part-050.bin",
       "size": 8388608,
-      "sha256": "cd6cbd97d612099ba0fb2a7677f3f83342b4cc3f84f44e52056378ff9a6c0873"
+      "sha256": "547ded3bc9a2647f329ed53f05b990df23c48394626510d2636c5e511857c826"
     },
     {
       "file": "part-051.bin",
       "size": 8388608,
-      "sha256": "eec4de2387d3f83d79ba06eaccb029a6f08b5b80991be4cee16c84f891a6a06b"
+      "sha256": "45ddb26d49e9d681e667420d98511ecdf0b741374d8fa0e84977ee68bdfe5e47"
     },
     {
       "file": "part-052.bin",
       "size": 8388608,
-      "sha256": "d0bd688d637cb5e8cf68d9e647ce201295431dceb72513b39cf8989d2407e64e"
+      "sha256": "ab2747d588914c3f07849362b2c8381a4997d91b1414188f75574544ae23a687"
     },
     {
       "file": "part-053.bin",
       "size": 8388608,
-      "sha256": "987965a44cc44f428fcece92a5c6cffb8f24136b9ec57e4278433f32b41fc12b"
+      "sha256": "252c66b48c02c69ef9b7dd39b8bf84ff55abd4ac950cc577699298cb0a6cc844"
     },
     {
       "file": "part-054.bin",
       "size": 8388608,
-      "sha256": "63db54423d8af041ef0c73b4c22846c7c25eafc9867a453a1381ca14b8b65475"
+      "sha256": "539682c32a8d57232a3af9610319d80068a4398b6784b65ee7792459ec2a9efd"
     },
     {
       "file": "part-055.bin",
@@ -367,7 +367,7 @@
     {
       "file": "part-072.bin",
       "size": 3986019,
-      "sha256": "9d504a1761e7404f0912fbfca46ffe39394ac46c875f466fa62f535f80a00b48"
+      "sha256": "9723b939482823ea669ca66f8e185ef8b0758befced870fe9f50fc32144e0351"
     }
   ]
 }
