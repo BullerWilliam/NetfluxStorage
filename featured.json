@@ -1,6 +1,6 @@
 {
   "title": "Featured Christmas Movies And Series",
-  "enabled": false,
+  "enabled": true,
   "movies": [
     "charlieandthechocolatefactory",
     "wonka",
