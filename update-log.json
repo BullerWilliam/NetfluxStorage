@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.61",
+    "title": "Require important updates at startup",
+    "markdown": "Netflux checks the required version when it opens and requires an update before continuing when a newer build is needed."
+  },
+  {
     "version": "1.2.60",
     "title": "Toggle captions directly from the player",
     "markdown": "Press C to toggle captions without opening a menu. Netflux prefers English, then Danish, and otherwise chooses the first available option; captions stay off when none are found."
