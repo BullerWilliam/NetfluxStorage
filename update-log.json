@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.62",
+    "title": "Keep prompts inside Netflux",
+    "markdown": "Setup, password, and confirmation prompts now appear in the themed app window, alongside update progress and Mini Player controls."
+  },
+  {
     "version": "1.2.61",
     "title": "Require important updates at startup",
     "markdown": "Netflux checks the required version when it opens and requires an update before continuing when a newer build is needed."
