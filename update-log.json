@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.67",
+    "title": "Play the hidden video inside Netflux",
+    "markdown": "The logo easter egg now plays in the Netflux player with a visible progress timeline and back button. Seeking and pausing are disabled during the video."
+  },
+  {
     "version": "1.2.66",
     "title": "Keep title cards in sync with themes",
     "markdown": "Poster-card action buttons now follow theme changes reliably, and cards in the add-to-collection menu use themed backgrounds with white text."
