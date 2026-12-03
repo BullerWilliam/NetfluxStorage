@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.64",
+    "title": "Check access when Netflux opens",
+    "markdown": "Netflux checks device access at startup and displays a locked screen for banned devices. Escape exits directly from the banned and backend unavailable screens."
+  },
+  {
     "version": "1.2.63",
     "title": "Keep Watch Party chat keystrokes in chat",
     "markdown": "While the chat box is focused, player shortcuts no longer pause playback, toggle captions, seek, or close the player."
