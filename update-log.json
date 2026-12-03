@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.63",
+    "title": "Keep Watch Party chat keystrokes in chat",
+    "markdown": "While the chat box is focused, player shortcuts no longer pause playback, toggle captions, seek, or close the player."
+  },
+  {
     "version": "1.2.62",
     "title": "Keep prompts inside Netflux",
     "markdown": "Setup, password, and confirmation prompts now appear in the themed app window, alongside update progress and Mini Player controls."
