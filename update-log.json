@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.65",
+    "title": "Show the correct access status",
+    "markdown": "A device listed as banned always sees the banned screen, even if a separate startup request fails."
+  },
+  {
     "version": "1.2.64",
     "title": "Check access when Netflux opens",
     "markdown": "Netflux checks device access at startup and displays a locked screen for banned devices. Escape exits directly from the banned and backend unavailable screens."
