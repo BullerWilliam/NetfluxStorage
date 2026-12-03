@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.66",
+    "title": "Keep title cards in sync with themes",
+    "markdown": "Poster-card action buttons now follow theme changes reliably, and cards in the add-to-collection menu use themed backgrounds with white text."
+  },
+  {
     "version": "1.2.65",
     "title": "Show the correct access status",
     "markdown": "A device listed as banned always sees the banned screen, even if a separate startup request fails."
