@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  id-token: write
 concurrency:
   group: netflux-update-announcement
   cancel-in-progress: false
@@ -17,18 +18,12 @@ jobs:
     steps:
       - name: Send the verified release to Netflux Manager
         env:
-          WNS_RELEASE_TOKEN: ${{ secrets.WNS_RELEASE_TOKEN }}
           RELEASE_COMMIT: ${{ github.sha }}
         run: |
           python3 - <<'PY'
-          import json, os, re, urllib.request, urllib.error
+          import json, os, re, urllib.request, urllib.error, urllib.parse
 
-          token = os.environ.get("WNS_RELEASE_TOKEN", "")
-          if not token:
-              print("Push alerts are not configured; no notification sent.")
-              raise SystemExit(0)
-          if not re.fullmatch(r"[a-f0-9]{64}", token):
-              raise SystemExit("Invalid release token format.")
+          announce = "https://netflux-manager.vercel.app/update-push/announce"
           commit = os.environ["RELEASE_COMMIT"]
           assert re.fullmatch(r"[a-f0-9]{40}", commit)
           base = "https://raw.githubusercontent.com/BullerWilliam/NetfluxStorage/" + commit
@@ -45,11 +40,18 @@ jobs:
                   return None
 
           opener = urllib.request.build_opener(NoRedirect())
+          oidc_url = os.environ["ACTIONS_ID_TOKEN_REQUEST_URL"] + "&" + urllib.parse.urlencode({"audience": announce})
+          def token():
+              request = urllib.request.Request(oidc_url, headers={
+                  "Authorization": "Bearer " + os.environ["ACTIONS_ID_TOKEN_REQUEST_TOKEN"]})
+              with opener.open(request, timeout=15) as result:
+                  return json.load(result)["value"]
+
           cursor, accepted, failed = None, 0, 0
           while True:
               payload = json.dumps(dict(version=version, sha256=sha, cursor=cursor)).encode()
-              req = urllib.request.Request("https://netflux-manager.vercel.app/update-push/announce", data=payload,
-                  headers={"Content-Type": "application/json", "Authorization": "Bearer " + token})
+              req = urllib.request.Request(announce, data=payload,
+                  headers={"Content-Type": "application/json", "Authorization": "Bearer " + token()})
               try:
                   with opener.open(req, timeout=300) as result:
                       response = json.load(result)
@@ -63,10 +65,10 @@ jobs:
               next_cursor = response["cursor"]
               if not next_cursor:
                   break
-              if not re.fullmatch(r"[a-f0-9]{64}", next_cursor) or next_cursor == cursor:
+              if not re.fullmatch(r"[a-f0-9-]{36}_[a-f0-9]{64}", next_cursor) or next_cursor == cursor:
                   raise SystemExit("Manager returned an invalid cursor.")
               cursor = next_cursor
-          print(f"Windows accepted {accepted} update alerts. Failed: {failed}.")
+          print(f"Browser push accepted {accepted} update alerts. Failed: {failed}.")
           if failed:
               raise SystemExit("Rerun to retry failures. Acknowledged installations are skipped.")
           PY
