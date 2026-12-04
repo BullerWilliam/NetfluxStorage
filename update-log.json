@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.72",
+    "title": "Retry startup connection checks",
+    "markdown": "If Netflux cannot reach its backend during startup, retry the connection checks without bypassing device access or version reporting."
+  },
+  {
     "version": "1.2.71",
     "title": "Dismiss the low battery alert",
     "markdown": "The close button on the low battery alert now responds, while the alert stays out of the way of other app controls."
