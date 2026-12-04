@@ -22,3 +22,7 @@
 ## 1.2.70
 
 - **HEX field rewrites the color while you type.** In the theme color picker, type `#123ABC` from scratch. It expands after three digits and leaves `ABC#112233` with an invalid-color warning.
+
+## 1.2.71
+
+- **Low-battery alert covers toolbar controls.** At 1024×768, the alert obscures Home’s Filter and Sort controls and the top-right Collection buttons until dismissed.
