@@ -8,3 +8,8 @@
 - **Slow startup check blocks entry.** A cold ban-list request exceeded the six-second deadline in QA. The app showed a connection error with no Retry.
 - **Catalog body read can exceed its timeout.** In an isolated test, the 12-second deadline did not cover a delayed response body.
 - **Partial catalog failure can look healthy.** In an isolated test, genres alone marked the catalog available even though both title lists failed.
+
+## 1.2.68
+
+- **Collection count uses the plural for one title.** A collection containing one item shows `1 titles` instead of `1 title`.
+- Still reproduced: Back ignored during a seek, mislabeled IMDb field with stale warning, and clipped suggestion text.
