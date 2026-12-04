@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.75",
+    "title": "Check playback and add video filters",
+    "markdown": "Developer mode marks visible titles as working or broken based on stream availability. Optional player filters add greyscale, oversaturated color, and animated noise."
+  },
+  {
     "version": "1.2.74",
     "title": "Show Windows emoji in Watch Party chat",
     "markdown": "Watch Party messages and the chat input now use Windows’ emoji-capable font."
