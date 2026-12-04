@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.74",
+    "title": "Show Windows emoji in Watch Party chat",
+    "markdown": "Watch Party messages and the chat input now use Windows’ emoji-capable font."
+  },
+  {
     "version": "1.2.73",
     "title": "Make startup, suggestions, and playback more reliable",
     "markdown": "Startup now distinguishes offline connections and timed out checks, and catalog failures no longer look like an empty library. Movie and series suggestions can be submitted without an IMDb ID, and their full text is available from the card. Back now closes the player after a seek finishes."
