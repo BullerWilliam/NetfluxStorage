@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.68",
+    "title": "Start the logo video faster",
+    "markdown": "The stream lookup now starts while the logo counter is being used, and playback favors a widely supported video format to help prevent blank video."
+  },
+  {
     "version": "1.2.67",
     "title": "Play the hidden video inside Netflux",
     "markdown": "The logo easter egg now plays in the Netflux player with a visible progress timeline and back button. Seeking and pausing are disabled during the video."
