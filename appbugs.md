@@ -13,3 +13,8 @@
 
 - **Collection count uses the plural for one title.** A collection containing one item shows `1 titles` instead of `1 title`.
 - Still reproduced: Back ignored during a seek, mislabeled IMDb field with stale warning, and clipped suggestion text.
+
+## 1.2.69
+
+- **Update log can undercount available updates.** When 1.2.70 became available, the Update tab showed `0 updates behind` until Refresh.
+- **The update count uses the plural for one update.** With one available update, it shows `1 updates behind`.
