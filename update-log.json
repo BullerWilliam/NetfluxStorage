@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.77",
+    "title": "Get notified about Netflux updates",
+    "markdown": "Enable update alerts and announcements from Netflux Settings. Windows checks every five minutes without keeping Netflux open."
+  },
+  {
     "version": "1.2.76",
     "title": "Keep version details inside the app",
     "markdown": "Netflux no longer creates a separate version.txt file beside its executable when it starts or installs an update."
