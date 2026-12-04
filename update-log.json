@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.76",
+    "title": "Keep version details inside the app",
+    "markdown": "Netflux no longer creates a separate version.txt file beside its executable when it starts or installs an update."
+  },
+  {
     "version": "1.2.75",
     "title": "Check playback and add video filters",
     "markdown": "Developer mode marks visible titles as working or broken based on stream availability. Optional player filters add greyscale, oversaturated color, and animated noise."
