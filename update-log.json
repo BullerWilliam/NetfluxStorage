@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.69",
+    "title": "Keep update progress in its own window",
+    "markdown": "When Netflux updates, a compact borderless window shows the progress and the main app returns if the update cannot complete."
+  },
+  {
     "version": "1.2.68",
     "title": "Start the logo video faster",
     "markdown": "The stream lookup now starts while the logo counter is being used, and playback favors a widely supported video format to help prevent blank video."
