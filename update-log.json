@@ -1,9 +1,5 @@
 [
-  {
-    "version": "1.2.77",
-    "title": "Get notified about Netflux updates",
-    "markdown": "Enable update alerts and announcements from Netflux Settings. Windows checks every five minutes without keeping Netflux open."
-  },
+  { "version": "1.2.78", "title": "Remove update notifications", "markdown": "Removes the notification feature and cleans up the scheduled check from version 1.2.77." },
   {
     "version": "1.2.76",
     "title": "Keep version details inside the app",
