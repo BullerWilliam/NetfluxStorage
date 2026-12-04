@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.77",
+    "title": "Get update notes while Netflux is closed",
+    "markdown": "Netflux checks for new releases in the background and shows their release notes as Windows notifications."
+  },
+  {
     "version": "1.2.76",
     "title": "Keep version details inside the app",
     "markdown": "Netflux no longer creates a separate version.txt file beside its executable when it starts or installs an update."
