@@ -18,3 +18,7 @@
 
 - **Update log can undercount available updates.** When 1.2.70 became available, the Update tab showed `0 updates behind` until Refresh.
 - **The update count uses the plural for one update.** With one available update, it shows `1 updates behind`.
+
+## 1.2.70
+
+- **HEX field rewrites the color while you type.** In the theme color picker, type `#123ABC` from scratch. It expands after three digits and leaves `ABC#112233` with an invalid-color warning.
