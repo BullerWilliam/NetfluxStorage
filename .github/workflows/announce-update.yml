@@ -1,0 +1,72 @@
+name: Announce published Netflux update
+on:
+  push:
+    branches: [main]
+    paths: [version.txt]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: netflux-update-announcement
+  cancel-in-progress: false
+jobs:
+  announce:
+    if: github.repository == 'BullerWilliam/NetfluxStorage' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: Send the verified release to Netflux Manager
+        env:
+          WNS_RELEASE_TOKEN: ${{ secrets.WNS_RELEASE_TOKEN }}
+          RELEASE_COMMIT: ${{ github.sha }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, urllib.request, urllib.error
+
+          token = os.environ.get("WNS_RELEASE_TOKEN", "")
+          if not token:
+              print("Push alerts are not configured; no notification sent.")
+              raise SystemExit(0)
+          if not re.fullmatch(r"[a-f0-9]{64}", token):
+              raise SystemExit("Invalid release token format.")
+          commit = os.environ["RELEASE_COMMIT"]
+          assert re.fullmatch(r"[a-f0-9]{40}", commit)
+          base = "https://raw.githubusercontent.com/BullerWilliam/NetfluxStorage/" + commit
+          with urllib.request.urlopen(base + "/version.txt", timeout=15) as result:
+              version = result.read(100).decode().strip()
+          with urllib.request.urlopen(base + "/App/manifest.json", timeout=15) as result:
+              manifest = json.load(result)
+          sha = manifest.get("sha256", "")
+          if not re.fullmatch(r"\d+\.\d+\.\d+", version) or not re.fullmatch(r"[a-f0-9]{64}", sha):
+              raise SystemExit("Release marker or checksum is invalid.")
+
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, *args, **kwargs):
+                  return None
+
+          opener = urllib.request.build_opener(NoRedirect())
+          cursor, accepted, failed = None, 0, 0
+          while True:
+              payload = json.dumps(dict(version=version, sha256=sha, cursor=cursor)).encode()
+              req = urllib.request.Request("https://netflux-manager.vercel.app/update-push/announce", data=payload,
+                  headers={"Content-Type": "application/json", "Authorization": "Bearer " + token})
+              try:
+                  with opener.open(req, timeout=300) as result:
+                      response = json.load(result)
+              except urllib.error.HTTPError as error:
+                  if error.code == 409:
+                      print("This commit is no longer the current published package; skipped.")
+                      raise SystemExit(0)
+                  raise SystemExit(f"Manager returned HTTP {error.code}; no further pages attempted.")
+              accepted += response["accepted"]
+              failed += response["failed"]
+              next_cursor = response["cursor"]
+              if not next_cursor:
+                  break
+              if not re.fullmatch(r"[a-f0-9]{64}", next_cursor) or next_cursor == cursor:
+                  raise SystemExit("Manager returned an invalid cursor.")
+              cursor = next_cursor
+          print(f"Windows accepted {accepted} update alerts. Failed: {failed}.")
+          if failed:
+              raise SystemExit("Rerun to retry failures. Acknowledged installations are skipped.")
+          PY
