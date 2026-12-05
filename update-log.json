@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.86",
+    "title": "Clear theater progress whenever you want",
+    "markdown": "Theater game data can now be cleared at any time, and the theater restarts with a fresh save."
+  },
+  {
     "version": "1.2.85",
     "title": "Keep theater movies playing smoothly",
     "markdown": "Theater screens now play movies without missing video sections, and theater playback finishes closing before a regular movie starts so both viewing options stay responsive."
