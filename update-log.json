@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.84",
+    "title": "Give every theater its own show",
+    "markdown": "Each room now changes movies independently, with its poster and title shown outside the correct screen. The entrance foyer opens directly into the theater hall, long movies play on a shorter two-minute schedule, and theater streams close when you leave Playables so regular playback stays responsive. Playables starts with a game card and offers a developer-only data reset."
+  },
+  {
     "version": "1.2.83",
     "title": "Give guests a staffed ticket line",
     "markdown": "Guests now wait in line until a ticket worker serves them, and ticket money is added only after service. Left and right movement now matches the controls, and unused floor space around the hallway has been removed."
