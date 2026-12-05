@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.80",
+    "title": "Give the theater a colorful new look",
+    "markdown": "The theater now has a bright tiled lobby, colorful screen rooms, character-like guests and staff, and clear cash, guest, and room counters."
+  },
+  {
     "version": "1.2.79",
     "title": "Build and run Netflux Theater",
     "markdown": "Open Playables to walk the theater floor, sell and collect tickets, expand rooms, hire staff, and watch movies on the theater screen. Settings are now grouped into clearer sections."
