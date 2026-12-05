@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.85",
+    "title": "Keep theater movies playing smoothly",
+    "markdown": "Theater screens now play movies without missing video sections, and theater playback finishes closing before a regular movie starts so both viewing options stay responsive."
+  },
+  {
     "version": "1.2.84",
     "title": "Give every theater its own show",
     "markdown": "Each room now changes movies independently, with its poster and title shown outside the correct screen. The entrance foyer opens directly into the theater hall, long movies play on a shorter two-minute schedule, and theater streams close when you leave Playables so regular playback stays responsive. Playables starts with a game card and offers a developer-only data reset."
