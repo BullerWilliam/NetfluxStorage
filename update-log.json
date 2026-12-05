@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.82",
+    "title": "Build a lively theater",
+    "markdown": "Guests now queue on their own, buy tickets that go straight into your wallet, take a seat for a minute, and then leave. Each screening room can play a different movie, and the longer hallway, front sign, and extra ticket booths give your theater room to grow."
+  },
+  {
     "version": "1.2.81",
     "title": "Make the theater screen and cash clearer",
     "markdown": "Movies now appear reliably on the theater screen, movement follows the expected left and right directions, and ticket sales, collected money, and purchases have clear animated feedback. The theater view focuses on your money instead of guest and room counters."
