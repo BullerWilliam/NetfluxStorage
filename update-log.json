@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.83",
+    "title": "Give guests a staffed ticket line",
+    "markdown": "Guests now wait in line until a ticket worker serves them, and ticket money is added only after service. Left and right movement now matches the controls, and unused floor space around the hallway has been removed."
+  },
+  {
     "version": "1.2.82",
     "title": "Build a lively theater",
     "markdown": "Guests now queue on their own, buy tickets that go straight into your wallet, take a seat for a minute, and then leave. Each screening room can play a different movie, and the longer hallway, front sign, and extra ticket booths give your theater room to grow."
