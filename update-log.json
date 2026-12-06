@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.89",
+    "title": "Ticket service follows your position",
+    "markdown": "The quick counter service now works only while you stay at the booth. When you leave, the guest returns to the queue or a ticket worker takes over at their regular pace."
+  },
+  {
     "version": "1.2.88",
     "title": "Keep theater screens and posters working",
     "markdown": "Each theater poster now loads with its movie and stays outside the room. Theater screens retry a fresh stream if setup fails, and the entrance foyer walls sit closer around the lobby."
