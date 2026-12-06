@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.88",
+    "title": "Keep theater screens and posters working",
+    "markdown": "Each theater poster now loads with its movie and stays outside the room. Theater screens retry a fresh stream if setup fails, and the entrance foyer walls sit closer around the lobby."
+  },
+  {
     "version": "1.2.87",
     "title": "Serve guests faster at the ticket booth",
     "markdown": "Theater guests now buy tickets quickly when you work the counter, while ticket workers can be upgraded to serve faster. The entrance sign reads correctly and the lobby walls fit closer around the foyer."
