@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.91",
+    "title": "Keep theater artwork and streams visible",
+    "markdown": "Theater posters now show a title card while artwork retries, then switch to the movie poster when it loads. Screen streams start in a paced queue, and a rate-limited stream waits five seconds before retrying."
+  },
+  {
     "version": "1.2.90",
     "title": "Improve theater posters and stream recovery",
     "markdown": "Sleeping workers now show a floating Z, and guests at your counter are served at a steadier pace. Theater posters retry when artwork is unavailable, while rate-limited movies wait five seconds before trying again."
