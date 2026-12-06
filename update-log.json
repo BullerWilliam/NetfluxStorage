@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.90",
+    "title": "Improve theater posters and stream recovery",
+    "markdown": "Sleeping workers now show a floating Z, and guests at your counter are served at a steadier pace. Theater posters retry when artwork is unavailable, while rate-limited movies wait five seconds before trying again."
+  },
+  {
     "version": "1.2.89",
     "title": "Ticket service follows your position",
     "markdown": "The quick counter service now works only while you stay at the booth. When you leave, the guest returns to the queue or a ticket worker takes over at their regular pace."
