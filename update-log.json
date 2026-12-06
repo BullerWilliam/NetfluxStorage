@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.92",
+    "title": "Simplify the theater display",
+    "markdown": "The theater floor no longer has a hint panel covering the bottom of the view. Wallet totals switch to compact thousands, such as $2.8K."
+  },
+  {
     "version": "1.2.91",
     "title": "Keep theater artwork and streams visible",
     "markdown": "Theater posters now show a title card while artwork retries, then switch to the movie poster when it loads. Screen streams start in a paced queue, and a rate-limited stream waits five seconds before retrying."
