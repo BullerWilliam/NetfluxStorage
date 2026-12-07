@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.101",
+    "title": "Build a daily goal streak",
+    "markdown": "Complete the theater's daily ticket goal on consecutive days to raise its payout by 10% each day, up to double rewards. Each streak day also adds 2% to offline income, up to 20%; missing a day resets the streak."
+  },
+  {
     "version": "1.2.100",
     "title": "Set your ticket prices",
     "markdown": "Playables lets you raise ticket prices up to $20. Higher prices earn more per guest and slightly increase offline income, while guests arrive more slowly."
