@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.95",
+    "title": "Handle server-picker pages",
+    "markdown": "When a source page offers a server picker instead of stream configuration, Netflux now selects Vidfast and captures its HLS playlist for playback."
+  },
+  {
     "version": "1.2.94",
     "title": "Retry missing player configuration",
     "markdown": "If the stream player's page arrives without its API configuration, Netflux waits two seconds and retries up to five times before reporting the playback error."
