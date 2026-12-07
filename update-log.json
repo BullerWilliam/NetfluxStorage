@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.100",
+    "title": "Set your ticket prices",
+    "markdown": "Playables lets you raise ticket prices up to $20. Higher prices earn more per guest and slightly increase offline income, while guests arrive more slowly."
+  },
+  {
     "version": "1.2.99",
     "title": "Add a daily theater challenge",
     "markdown": "Playables now tracks a daily ticket goal, shows its progress and bonus in the theater panel, and pays the bonus automatically when the goal is complete."
