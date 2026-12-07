@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.103",
+    "title": "Open a snack bar",
+    "markdown": "Playables adds a themed 3D snack bar that guests visit before their movie. Upgrade it for more snack sales per guest, better reviews, and higher offline earnings."
+  },
+  {
     "version": "1.2.102",
     "title": "Earn better guest reviews",
     "markdown": "Guests now review ticket prices, queue times, amenities, and service after their visit. A stronger theater rating brings in visitors faster, so upgrades and working the counter help grow attendance."
