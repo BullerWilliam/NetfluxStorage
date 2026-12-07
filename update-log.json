@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.102",
+    "title": "Earn better guest reviews",
+    "markdown": "Guests now review ticket prices, queue times, amenities, and service after their visit. A stronger theater rating brings in visitors faster, so upgrades and working the counter help grow attendance."
+  },
+  {
     "version": "1.2.101",
     "title": "Build a daily goal streak",
     "markdown": "Complete the theater's daily ticket goal on consecutive days to raise its payout by 10% each day, up to double rewards. Each streak day also adds 2% to offline income, up to 20%; missing a day resets the streak."
