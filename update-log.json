@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.98",
+    "title": "Give the theater more depth and momentum",
+    "markdown": "Playables seating faces the screen, hallway posters are framed toward the hall, theater walls and trim follow the active theme, movement coasts after release, zoom goes closer, and theater income accumulates for up to 12 hours away."
+  },
+  {
     "version": "1.2.97",
     "title": "Keep Netflux on-screen",
     "markdown": "Netflux now fills the active monitor and moves back on-screen when it opens, resumes playback, exits mini-player mode, or the display layout changes."
