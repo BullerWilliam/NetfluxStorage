@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.2.94",
+    "title": "Retry missing player configuration",
+    "markdown": "If the stream player's page arrives without its API configuration, Netflux waits two seconds and retries up to five times before reporting the playback error."
+  },
+  {
     "version": "1.2.93",
     "title": "Pause and polish Playables",
     "markdown": "The theater pauses its simulation and screen streams when you hide, minimize, or leave Playables, so regular playback has room to run. The foyer and room walls line up as rooms are added, and guests and player move with smoother frame-paced steps through connected walkways."
