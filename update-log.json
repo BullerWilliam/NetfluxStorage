@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.3.8",
+    "title": "Recover playback from preview-only streams",
+    "markdown": "When the stream service returns preview images instead of video, Netflux skips them and loads a playable stream."
+  },
+  {
     "version": "1.3.7",
     "title": "Recover streams that stop at startup",
     "markdown": "Netflux detects streams that end early or stop advancing after the intro, retries playback up to five times, and shows an error if the stream still will not start."
