@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.3.2",
+    "title": "Restore settings tabs and stream playback",
+    "markdown": "Settings are organized into Appearance, Playback, Account, and Advanced tabs. Stream resolution accepts the provider's current signed player URLs and uses their origin for playback requests."
+  },
+  {
     "version": "1.3.1",
     "title": "Polish custom themes and playback setup",
     "markdown": "The background style menu follows the active theme, hue selection jumps to clicks and tracks drags, and image previews fit the editor. Playback again retries missing player configuration and handles server-picker pages."
