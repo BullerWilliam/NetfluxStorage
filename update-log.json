@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.3.7",
+    "title": "Recover streams that stop at startup",
+    "markdown": "Netflux detects streams that end early or stop advancing after the intro, retries playback up to five times, and shows an error if the stream still will not start."
+  },
+  {
     "version": "1.3.6",
     "title": "Keep the full library scroll range",
     "markdown": "The library scrollbar now reserves space for title cards that load as you scroll, so its thumb represents the full filtered list from the start."
