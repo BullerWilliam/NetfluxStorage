@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.3.6",
+    "title": "Keep the full library scroll range",
+    "markdown": "The library scrollbar now reserves space for title cards that load as you scroll, so its thumb represents the full filtered list from the start."
+  },
+  {
     "version": "1.3.5",
     "title": "Load title cards as you scroll",
     "markdown": "Library pages now load the first group of title cards immediately and add more as you scroll, reducing freezes when switching tabs and returning to Home."
