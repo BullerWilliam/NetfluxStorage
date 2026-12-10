@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.3.9",
+    "title": "Restore player controls above video",
+    "markdown": "Player controls are brought back above the video when Netflux is restored or its video view is attached."
+  },
+  {
     "version": "1.3.8",
     "title": "Recover playback from preview-only streams",
     "markdown": "When the stream service returns preview images instead of video, Netflux skips them and loads a playable stream."
