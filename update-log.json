@@ -1,8 +1,33 @@
 [
   {
+    "version": "1.3.1",
+    "title": "Polish custom themes and playback setup",
+    "markdown": "The background style menu follows the active theme, hue selection jumps to clicks and tracks drags, and image previews fit the editor. Playback again retries missing player configuration and handles server-picker pages."
+  },
+  {
     "version": "1.3.0",
     "title": "Restore the classic Netflux experience",
     "markdown": "Netflux returns to its pre-Playables movie and series experience."
+  },
+  {
+    "version": "1.2.97",
+    "title": "Keep Netflux on-screen",
+    "markdown": "Netflux fills the active monitor and moves back on-screen when it opens, resumes playback, exits mini-player mode, or the display layout changes."
+  },
+  {
+    "version": "1.2.96",
+    "title": "Prepare playback sooner",
+    "markdown": "Netflux starts resolving a title's stream while you review its details and reuses the result when playback begins. It also warms WebView2 after startup and reapplies the full player size after attaching video."
+  },
+  {
+    "version": "1.2.95",
+    "title": "Handle server-picker pages",
+    "markdown": "When a source page offers a server picker instead of stream configuration, Netflux now selects Vidfast and captures its HLS playlist for playback."
+  },
+  {
+    "version": "1.2.94",
+    "title": "Retry missing player configuration",
+    "markdown": "If the stream player's page arrives without its API configuration, Netflux waits two seconds and retries up to five times before reporting the playback error."
   },
   {
     "version": "1.2.78",
