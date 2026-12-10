@@ -1,5 +1,10 @@
 [
   {
+    "version": "1.3.4",
+    "title": "Delete saved custom themes",
+    "markdown": "Custom theme cards now include a Delete action with confirmation. Deleting the active theme returns Netflux to the system default, and an empty collection shows the create-theme prompt again."
+  },
+  {
     "version": "1.3.3",
     "title": "Fix update status and navigation icons",
     "markdown": "The Watch Party selection is highlighted consistently, the Update tab uses a supported Microsoft icon, and the update log marks the running release as current with correct singular wording."
