@@ -134215,5 +134215,35 @@
         ]
       }
     ]
+  },
+  "tt0115362": {
+    "title": "Skuggornas Hus",
+    "year": "1996",
+    "studio": "",
+    "description": "In Mexico, a financier on the run poses as a man he just murdered, only to find out that the man was also a murderer.",
+    "language": "",
+    "imdb": "tt0115362",
+    "seasons": [
+      {
+        "number": 1,
+        "episodes": [
+          {
+            "number": 1,
+            "title": "Avsnitt 1",
+            "description": ""
+          },
+          {
+            "number": 2,
+            "title": "Avsnitt 2",
+            "description": ""
+          },
+          {
+            "number": 3,
+            "title": "Avsnitt 3",
+            "description": ""
+          }
+        ]
+      }
+    ]
   }
 }
