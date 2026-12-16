@@ -1,65 +1,48 @@
 {
-  "file": "AdvancedIPScannerExtended.zip",
-  "product": "Advanced IP Scanner Extended",
-  "version": "2.5.4594.1-extended.1",
-  "size": 84297771,
-  "sha256": "5f2be05bd8b0d605da4bc25aa6543729533e9f6b1aff3ae71255bcd775f11dea",
-  "chunkSize": 8388608,
+  "version": "2.5.4594.1-extended.2",
+  "file": "AdvancedIPScannerExtended.exe",
+  "size": 60466089,
+  "sha256": "d35f30e4863a4ffbab9fd7099c53e2ee88e34b309b9c21c85b906da33c8deb77",
   "chunks": [
     {
       "file": "part-000.bin",
       "size": 8388608,
-      "sha256": "90864e190270a789e29f940a828e46260bc74328db9ce5dbd274146c0dc1f744"
+      "sha256": "7a93f8cd206eab4ba23bb45ca775db7db80d19eb6a601b825e81e587b4d81d60"
     },
     {
       "file": "part-001.bin",
       "size": 8388608,
-      "sha256": "498898282e8b12f0400b7b164944f02b4cfb7792fe7b50e3837ef419484f50c3"
+      "sha256": "984395d1fefaae8caaee1a5f6307fb0cafe21fad383576c8abd0b102b5f4f353"
     },
     {
       "file": "part-002.bin",
       "size": 8388608,
-      "sha256": "0be7ac97d54b17fc434abf08706d259ada7a82e67ec9a53d692860247e444f32"
+      "sha256": "6fc118342270fa139167b998984391cca6d522bcff253a34f8a2a20c84a7c1fc"
     },
     {
       "file": "part-003.bin",
       "size": 8388608,
-      "sha256": "0382014727b7663dd49a542bdafb38ad781365d574d52cb56876224353b49527"
+      "sha256": "d8d53d1872ad3be9b68f1033904916d3ee08825d9373afd8871af0417a0b7161"
     },
     {
       "file": "part-004.bin",
       "size": 8388608,
-      "sha256": "d150440d54e25db76fba99d9ab356c5a03615daafc52a4ad0cddcf8348d105f8"
+      "sha256": "07c6b3343b1a67e5e2eaf79e9f5e20f3698bf15cd3cc2b4b03ae1934ec3eaeb3"
     },
     {
       "file": "part-005.bin",
       "size": 8388608,
-      "sha256": "b186171e0bc4c26ce349f83d1b9484c1affdc2a70df8d45c13eb9a1d8b8ee129"
+      "sha256": "ee2a1913157925e69bbff5d7c0d51a7b97f9f3e434d320700431e0a5dea4eb8f"
     },
     {
       "file": "part-006.bin",
       "size": 8388608,
-      "sha256": "8bfce61f638bae436b6f8892c97d7fbcbf8c9453ad0effa491538a9a71d42a45"
+      "sha256": "52c9923d0a27bfb3ebc2104cfb6c5ed3c82b74914c43002d8c47c0cf4870fe78"
     },
     {
       "file": "part-007.bin",
-      "size": 8388608,
-      "sha256": "7a3842ed61b9522fa403f790a486aaad758466b232992db16f0e096267a1878e"
-    },
-    {
-      "file": "part-008.bin",
-      "size": 8388608,
-      "sha256": "6ffeff8871d1519dddcfaad75e2bace29e5b2265b3216f680d0b56746d8a03e7"
-    },
-    {
-      "file": "part-009.bin",
-      "size": 8388608,
-      "sha256": "8ee6868188b942b3f83903242b8e06dcb1568c8a8cdbd635756ae9a6350b9fca"
-    },
-    {
-      "file": "part-010.bin",
-      "size": 411691,
-      "sha256": "bb33b774e5d9cb10b8dc3b32ca30a88bd7d80896485fd50097809d4996766102"
+      "size": 1745833,
+      "sha256": "264cc0bdc995d6e837d04377d6bf702ce5d36bc1d30e5bbb956279a37bd13710"
     }
   ]
 }
